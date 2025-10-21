@@ -1,0 +1,61 @@
+https://python-programming.quantecon.org/intro.html
+
+Variables and Strings
+Variables are used to assign labels to values. A string is a
+series of characters, surrounded by single or double quotes.
+Python's f-strings allow you to use variables inside strings to
+build dynamic messages
+
+Rules for Naming Variables
+
+Variable names can contain only letters, numbers, and underscores.
+They can start with a letter or an underscore, but not with a number.
+For instance, you can call a variable message_1 but not 1_message.
+
+•	 Spaces are not allowed in variable names, but underscores can be used
+to separate words in variable names. For example, greeting_message works
+but greeting message will cause errors.
+
+•	 Avoid using Python keywords and function names as variable names.
+For example, do not use the word print as a variable name; Python
+has reserved it for a particular programmatic purpose. (See “Python
+Keywords and Built-in Functions” on page 466.)
+
+•	 Variable names should be short but descriptive. For example, name is
+better than n, student_name is better than s_n, and name_length is better
+than length_of_persons_name.
+
+•	 Be careful when using the lowercase letter l and the uppercase letter O
+because they could be confused with the numbers 1 and 0.
+
+
+Tuples
+list_example = ("apple", 123, 456.678, False, ("Banana"))
+
+This is a tuple. Tuples are ordered, immutable collections. "Immutable" means you can't change their
+ contents (add, remove, or modify elements) once they are created. This makes them ideal for storing
+  data that shouldn't change, such as coordinates, database records, or configuration settings. They
+   are defined by using parentheses (). Because they can't be modified, they are generally faster
+    than lists.
+
+Sets
+list_example2 = {"apple", 123, 456.678, False, {"Banana"}}
+
+This is a set. Sets are unordered collections of unique elements. The elements themselves must be 
+immutable. Sets are used when you need to store a collection of items but don't care about their
+ order, and you need to ensure there are no duplicates. They are particularly useful for performing
+  mathematical set operations like unions, intersections, and differences. Sets are defined by using
+   curly braces {}. The example you provided with {"Banana"} is invalid because a set cannot contain 
+   a mutable type like another set. A correct example of a set would be:
+
+Python
+
+set_example = {"apple", 123, 456.678, False}
+Lists
+list_example3 = ["apple", 123, 456.678, False, ["Banana"]]
+
+This is a list. Lists are ordered, mutable collections. "Mutable" means you can change their
+ contents after creation by adding, removing, or modifying elements. This makes them the most
+  flexible of the three data types and the one you'll most often use for general-purpose data 
+  storage. They are defined by using square brackets []. As seen in your example, lists can also
+   contain other lists.

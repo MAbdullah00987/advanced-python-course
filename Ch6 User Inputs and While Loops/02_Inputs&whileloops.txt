@@ -1,0 +1,17 @@
+
+
+
+In this chapter you’ll learn how to accept user input so your program
+can then work with it. When your program needs a name, you’ll be able
+to prompt the user for a name. When your program needs a list of names,
+you’ll be able to prompt the user for a series of names. To do this, you’ll use
+the input() function.
+You’ll also learn how to keep programs running as long as users want
+them to, so they can enter as much information as they need to; then, your
+114   Chapter 7
+program can work with that information. You’ll use Python’s while loop to
+keep programs running as long as certain conditions remain true.
+With the ability to work with user input and the ability to control how
+long your programs run, you’ll be able to write fully interactive programs.
+
+How the input() Function Works

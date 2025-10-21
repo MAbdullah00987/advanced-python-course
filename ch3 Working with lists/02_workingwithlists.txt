@@ -1,0 +1,68 @@
+
+
+Looping Through an Entire List
+
+Avoiding Indentation Errors
+IndentationErrors in Python happen when you don't use the correct spacing at the beginning of a line
+ of code. Python relies on this spacing to define code blocks, like those in loops, functions,
+  and conditional statements.
+ 
+Key Rules to Avoid Indentation Errors
+Be Consistent: The most important rule is to use the same type of indentation for every line within a
+ code block. Either use spaces or tabs, but never mix them. The official style guide for Python, 
+ PEP 8, recommends using four spaces per indentation level.
+
+Use an IDE or Code Editor: Modern code editors like VS Code, PyCharm, and Sublime Text can be 
+configured to automatically handle indentation and will often display a visual warning if your 
+spacing is inconsistent.
+
+Correct Spacing: The number of spaces or tabs must be consistent for all lines at the same level 
+of indentation. An extra or missing space on a single line within a code block will cause an 
+IndentationError.
+
+Common Causes and Solutions
+Cause: Missing Indentation
+This happens when you forget to indent a line that belongs to a code block.
+
+Incorrect Code:
+Python
+for item in my_list:
+print(item)  # This line is not indented
+
+Corrected Code:
+Python
+for item in my_list:
+    print(item)  # Correctly indented with four spaces
+Cause: Extra Indentation
+This occurs when you indent a line that should not be part of a code block.
+
+Incorrect Code:
+Python
+print("Start of program")
+    print("This line is incorrectly indented")
+
+Corrected Code:
+Python
+print("Start of program")
+print("This line is now correct")
+Cause: Inconsistent Indentation
+This is the most common and difficult-to-spot error, where you mix spaces and tabs or use a 
+different number of spaces for different lines in the same block.
+
+Incorrect Code:
+Python
+if score > 100:
+    print("You win!")  # Indented with four spaces
+      print("Congratulations!") # Indented with seven spaces
+
+Corrected Code:
+Python
+if score > 100:
+    print("You win!")
+    print("Congratulations!") # Now uses the same indentation
+
+
+Defining a Tuple
+A tuple looks just like a list, except you use parentheses instead of square
+brackets. Once you define a tuple, you can access individual elements by
+using each item’s index, just as you would for a list.

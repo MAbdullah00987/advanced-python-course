@@ -1,0 +1,10 @@
+
+
+Operator	Meaning	                  Example	 Evaluates to
+==	        Equal to	              x == 5	 True if x is 5
+!=	        Not equal to	          x != 5	 True if x is not 5
+>	        Greater than	          x > 5	     True if x is greater than 5
+<	        Less than	              x < 5	     True if x is less than 5
+>=	        Greater than or equal to  x >= 5     True if x is greater than or equal to 5
+<=	        Less than or equal to	  x <= 5	 True if x is less than or equal to 5
+

@@ -1,0 +1,131 @@
+
+
+
+Strings
+A string is a series of characters. Anything inside quotes is considered
+a string in Python, and you can use single or double quotes around your
+strings like this:
+"This is a string."
+'This is also a string.'
+
+first example according to book
+name = "ada lovelace"
+print(name.title())
+
+Personal Message
+This exercise uses a variable to store a person's name and then prints a personalized
+ message using that variable. This demonstrates how to embed a variable's value within a
+  string.
+
+File Name: personal_message.py
+
+Example Code:
+
+Python
+
+name = "Eric"
+message = f"Hello {name}, would you like to learn some Python today?"
+print(message)
+Explanation:
+The name variable holds the string "Eric". The message variable is an f-string that uses
+ curly braces {} to insert the value of name directly into the string. When printed, the 
+ output is Hello Eric, would you like to learn some Python today?.
+
+ Integers
+You can add (+), subtract (-), multiply (*), and divide (/) integers in Python.
+
+>>> 2 + 3*4
+14
+>>> (2 + 3) * 4
+20
+
+Floats
+Python calls any number with a decimal point a float.
+
+For the most part, you can use floats without worrying about how they
+behave. Simply enter the numbers you want to use, and Python will most
+likely do what you expect:
+>>> 0.1 + 0.1
+0.2
+>>> 0.2 + 0.2
+0.4
+>>> 2 * 0.1
+0.2
+>>> 2 * 0.2
+0.4
+
+Multiple Assignment
+You can assign values to more than one variable using just a single line of
+code. This can help shorten your programs and make them easier to read;
+you’ll use this technique most often when initializing a set of numbers.
+For example, here’s how you can initialize the variables x, y, and z to zero:
+>>> x, y, z = 0, 0, 0
+
+
+Constants
+A constant is a variable whose value stays the same throughout the life of a
+program. Python doesn’t have built-in constant types, but Python programmers use all capital letters to indicate a variable should be treated as a constant and never be changed:
+MAX_CONNECTIONS = 5000
+
+Comments
+Comments are an extremely useful feature in most programming languages. Everything you’ve written in your programs so far is Python code.
+As your programs become longer and more complicated, you should add
+notes within your programs that describe your overall approach to the
+problem you’re solving. A comment allows you to write notes in your spoken
+language, within your programs.
+
+How Do You Write Comments?
+In Python, the hash mark (#) indicates a comment. Anything following a
+hash mark in your code is ignored by the Python interpreter. For example:
+# Say hello to everyone.
+print("Hello Python people!")
+Python ignores the first line and executes the second line.
+Hello Python people!
+
+When you’re deciding whether to write a comment, ask yourself if you
+had to consider several approaches before coming up with a reasonable way
+to make something work; if so, write a comment about your solution. It’s
+much easier to delete extra comments later than to go back and write comments for a sparsely commented program. From now on, I’ll use comments
+in examples throughout this book to help explain sections of code.
+
+TRY IT YOURSELF
+2-11. Adding Comments: Choose two of the programs you’ve written, and
+add at least one comment to each. If you don’t have anything specific to write
+because your programs are too simple at this point, just add your name and the
+current date at the top of each program file. Then write one sentence describing
+what the program does.
+
+
+The Zen of Python
+Beautiful is better than ugly.
+Explicit is better than implicit.
+Simple is better than complex.
+Complex is better than complicated.
+Flat is better than nested.
+Sparse is better than dense.
+Readability counts.
+Special cases aren't special enough to break the rules.
+Although practicality beats purity.
+Errors should never pass silently.
+Unless explicitly silenced.
+In the face of ambiguity, refuse the temptation to guess.
+There should be one-- and preferably only one --obvious way to do it.
+Although that way may not be obvious at first unless you're Dutch.
+Now is better than never.
+Although never is often better than *right* now.
+If the implementation is hard to explain, it's a bad idea.
+If the implementation is easy to explain, it may be a good idea.
+Namespaces are one honking great idea -- let's do more of those!
+
+
+
+
+Now is better than never.
+You could spend the rest of your life learning all the intricacies of
+Python and of programming in general, but then you’d never complete any
+projects. Don’t try to write perfect code; write code that works, and then
+decide whether to improve your code for that project or move on to something new.
+As you continue to the next chapter and start digging into more
+involved topics, try to keep this philosophy of simplicity and clarity in mind.
+Experienced programmers will respect your code more and will be happy to
+give you feedback and collaborate with you on interesting projects.
